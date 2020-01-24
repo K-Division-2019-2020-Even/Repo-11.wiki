@@ -180,4 +180,4 @@ Digital Printers are sometimes erroneously referred to as being “Digital Print
 |4.|Mg 90s Metal Gear Servo|349|
 |5.|36V Battery|499|
 |6.|Adhesive, Nut and Bolt, Holder ,Zip Tie, Plane ,Shaft pencil+ Marker + Pen +…|600|
-|Total||Rs 4000|
+|Total|--|Rs 4000|
