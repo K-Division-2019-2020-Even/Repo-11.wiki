@@ -157,13 +157,12 @@ Finally, click the Draw Vector command to start the machine.
 ### 
 |Sl.no|Components/parts used|Mechanism/principle identified|Links|
 |--|--|--|--|
-|1.|PCs Ne-ma stepper motors|A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.||
-|2.|Arduino Uno R3|The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits||
-|3.|Expansion board A4988 Driver|A4988 Driver CNC Shield Expansion Board for Arduino is an Arduino shield which controls four stepper motors by using four A4988 stepper motor driver boards. The board’s pinout is compatible with open source CNC control firmware Grbl. While the pinout makes it possible for the board to be used as an Arduino shield, the board can also be controlled by external signals using the parallel male headers to drive the stepper motors||
-|4.|Mg 90s Metal Gear Servo|This is a micro size servo motor metal gears. Metal gears provide strength/torque at the cost of higher weight and quicker wear-out. This servo motor gives stall torque of 1.8 Kg.cm at 4.8V and 2.2 Kg.cm at 6V. This is a good contender for small RC toys and robots.||
+|1.|PCs Ne-ma stepper motors|A stepper motor, also known as step motor or stepping motor, is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.|https://en.wikipedia.org/wiki/Stepper_motor  https://www.youtube.com/watch?v=eyqwLiowZiU|
+|2.|Arduino Uno R3|The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits|https://en.wikipedia.org/wiki/Arduino_Uno|
+|3.|Expansion board A4988 Driver|A4988 Driver CNC Shield Expansion Board for Arduino is an Arduino shield which controls four stepper motors by using four A4988 stepper motor driver boards. The board’s pinout is compatible with open source CNC control firmware Grbl. While the pinout makes it possible for the board to be used as an Arduino shield, the board can also be controlled by external signals using the parallel male headers to drive the stepper motors|https://en.wikipedia.org/wiki/Arduino_Uno|
+|4.|Mg 90s Metal Gear Servo|This is a micro size servo motor metal gears. Metal gears provide strength/torque at the cost of higher weight and quicker wear-out. This servo motor gives stall torque of 1.8 Kg.cm at 4.8V and 2.2 Kg.cm at 6V. This is a good contender for small RC toys and robots.|https://circuitdigest.com/article/servo-motor-basics|
 |5.|36V Battery|Provides the power required to run the machine.||
-|6.||||
-|7.||||
+
 ## Direct Solutions:
 ## Industrial Printers
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQfgxTDQ2B42ZICXflF1hYTYgiJSL2zUpSp0DTXx-rjubEVq4vU)
