@@ -1,59 +1,55 @@
 # 1. Problem Definition
-## Need statement: 
+## Need statement: There is a need for a machine that can draw different art forms on different substrates of various shapes.
 ## 1.1 Question and answer
 ### 
 |Sl.no|Questions|Answers|Objective /Function /Constraint|
 |----|----|---|---|
 |1.|Should the machine be automatic or manual?|The Machine should be semiautomatic|Objective|
-|2.|Machine should be fixed or portable?      | The Machine should be portable    |Objective|
-|3.|What should be the maximum weight of Machine?|Less than 2kgs|Constraint|
-|4.|What should be the Size of Machine?||Constraint|
-|5.|Should the machine be user friendly and budget friendly?|Yes of course||
-|6.|Which kind of design is the machine able to draw?|The machine should be able to draw different art forms of different substrates of various, which satisfies the user need ||
-|7.|Does the machine takes input from direct from AC supply or runs on battery backup?|The machine takes input from AC supply||
-|8.|How will the user interface with the machine?|Through the software installed on the computing device which is connect to the machine ||
-|9.|What about the maintenance required in the long term usage?|Machine requires: 1.Changing of pen tips for different usages or after exhaustion of the ink   2.Oiling and greasing of gears,threads and motors||
-|10.|How much time is required does the machine take should take to complete one full design?|It is dependent on complexity of the given design,it should not take more than 20 minutes ||
+|2.|What should be the approximate cost of the machine?|The should cost below Rs 4000|Constraint|
+|3.|Machine should be fixed or portable?      | The Machine should be portable    |Objective|
+|4.|What should be the maximum weight of Machine?|Less than 2kgs|Constraint|
+|5.|What should be the Size of Machine?|2ft*2ft|Constraint|
+|6.|Should the machine be user friendly ?|Yes of course|Objective|
+|7.|What kind of design do you want the machine to draw?|The machine should be able to draw different art forms of different substrates|Objective|
+|8.|Should the machine work on Ac supply or battery backup?|The machine should work on battery backup|Constraint|
+|9.|In what way do you want to interface with the machine?|Through the software installed on the computing device which is connect to the machine |Constraint|
+|10.|What other features are expected ?|Machine should indicate the end of process |Function|
+|11.|How much time should the machine take to complete one full design?|It should not take more than 20 minutes |Constraint|
 
 ## 1.2 Basic Survey and requirements
 
 |Sl.no|Observation from Surveys|Requirements|
 |--|--|--|
-|1.|Weight of Machine|It should be easy to carry and transportable|
+|1.|Weight of Machine|It should be portable|
 |2.|No of operations|The machine should work fine for at least 8 to 10 attempts|
 |3.|Cost|Machine should be built with minimum budget|
-|4.|No of bottle to be capped|--|
-|5.|Materials to be used |Materials used to build, must be non toxic and light weight|
+|4.|No of drawings to be drawn|It should draw at least one design within 20 minutes|
+|5.|Materials to be used |Materials used to build, must be reliable and light weight|
 
 ## 1.3 Identifying Client's Objectives
 
 |Sl.no|Objectives|
 |--|--|
-|1.|Machine should be Semi-automatic.|
+|1.|Machine should be Semi-automatic|
 |2.|Machine should be portable|
-|3.|Machine should be hygienic|
+|3.|Machine should require less maintenance|
 |4.|Machine should be User-friendly|
-## _Problem definition version 1.1_ :- 
+## _Problem definition version 1.1_ :- Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly.
 ## 1.4 Identify constraints
 |Sl.no|constraints|
 |--|--|
-|1.||
-|2.||
-|3.||
-|4.||
-|5.||
-|6.||
-|7.||
-|8.||
-|9.||
-## _Problem definition version 1.2_:-
+|1.|Machine should weigh under 2 kgs|
+|2.|Machine should cost under under Rs 4000|
+|3.|Size of the machine should be 2ft*2ft|
+|4.|The machine should work on battery backup of around 3 hours|
+|5.|The machine should have an interface through computing device |
+|6.|The machine should complete any design within 20 minutes|
+
+## _Problem definition version 1.2_:-Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly,it should be able to draw a different number Of art forms on any kind of surface, it should 
 ## 1.5 Establish Functions
 |Sl.no|Functions|
 |--|--|
-|1.||
-|2.||
-|3.||
-|4.||
-|5.||
-|6.||
+|1.|The machine should be able to draw various shapes|
+|2.|Machine should have an indicator , to indicate the completion of task|
+
 ## _Problem definition version 1.3_ :-
