@@ -16,6 +16,7 @@
 |6.||||
 |7.||||
 ## Direct Solutions:
+## Industrial Printers
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQfgxTDQ2B42ZICXflF1hYTYgiJSL2zUpSp0DTXx-rjubEVq4vU)
 ## Cost Estimation:
 |Sl.no|Components|Cost|
