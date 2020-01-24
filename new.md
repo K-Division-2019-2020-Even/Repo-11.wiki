@@ -39,17 +39,17 @@
 |Sl.no|constraints|
 |--|--|
 |1.|Machine should weigh under 2 kgs|
-|2.|Machine should cost under under Rs 4000|
+|2.|Machine should cost under Rs 4000|
 |3.|Size of the machine should be 2ft*2ft|
 |4.|The machine should work on battery backup of around 3 hours|
 |5.|The machine should have an interface through computing device |
 |6.|The machine should complete any design within 20 minutes|
 
-## _Problem definition version 1.2_:-Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly,it should be able to draw a different number Of art forms on any kind of surface, it should 
+## _Problem definition version 1.2_:-Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly,it should be able to draw a different number Of art forms on any kind of surface, it should weigh under 2kgs, cost should be under Rs 4000,size of the machine should be 2ft*2ft ,it should work on battery backup of around 3 hours, it should have an interface through computing device, it should complete any design within 20 minutes. 
 ## 1.5 Establish Functions
 |Sl.no|Functions|
 |--|--|
 |1.|The machine should be able to draw various shapes|
 |2.|Machine should have an indicator , to indicate the completion of task|
 
-## _Problem definition version 1.3_ :-
+## _Problem definition version 1.3_ :-Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly,it should be able to draw a different number Of art forms on any kind of surface, it should weigh under 2kgs, cost should be under Rs 4000,size of the machine should be 2ft*2ft ,it should work on battery backup of around 3 hours, it should have an interface through computing device, it should complete any design within 20 minutes.The bot should indicate the completion of task>
