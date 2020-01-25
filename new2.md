@@ -1,159 +1,81 @@
-# • Gathering Pertinent Information 
+# • Gathering Pertinent Information
+
+## Need Statement:
+### There is a need for a machine that can draw different art forms on different substrates of various shapes
+
+ 
 ## Existing solutions to the problem:
+
 ## Plotters(Pen Head):
+
 ![](https://www.esko.com/-/media/Esko/Images/2019/Solutions/Digital-cutting-plotter/Kongsberg-X20-flexi-head-kiss-cut-Pen-tool-updated.ashx?h=549&w=671)
 
 A plotter is a graphics printer that draws images with ink pens. Plotters actually draw point-to-point lines directly from vector graphics files. The plotter was the first computer output device that could print graphics as well as accommodate full-size engineering and architectural drawings. Using multiple colored pens, plotters were also able to print in color long before inkjet printers became an alternative
+
+## CNC Routers:
+ 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTIgPlRIOmctKnseDlEl4kC1RgzQGXpxxocjyjxpyi8STiGijKg)
+
+### A computer numerical control (CNC) router is a computer-controlled cutting machine related to the hand-held router used for cutting various hard materials, such as wood, composites, aluminium, steel, plastics, glass, and foams. CNC routers can perform the tasks of many carpentry shop machines such as the panel saw, the spindle moulder, and the boring machine. They can also cut mortises and tenons.
+
+A CNC router is very similar in concept to a CNC milling machine. Instead of routing by hand, tool paths are controlled via computer numerical control. The CNC router is one of many kinds of tools that have CNC variants.
+
+A CNC router typically produces consistent and high-quality work and improves factory productivity. Unlike a jig router, the CNC router can produce a one-off as effectively as repeated identical production. Automation and precision are the key benefits of CNC router tables.
+
+A CNC router can reduce waste, the frequency of errors, and the time the finished product takes to get to market.
+
+
 ## DIY projects:
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/08/Webp.net-compress-image-2.jpg)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105309.png)
 
-Homework Writing Machine
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105322.png)
 
-Fig 3: Homwork Writing Machine
-https://www.creativitybuzz.org/how-to-make-homework-writing-machine/
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105529.png)
 
-Homework writing machine is automatic writing machine use for the typing any type of text and drawing any design on paper. Homework writing machine is working like a CNC machine. This Machine is working on 3 axis (X, Y, Z). This three axis motion is given by stepper motor and servo motor.
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105559.png)
 
-Tools to be used
-Drill machine
-Screw Driver
-Computer / Laptop
-Glue gun
-Materials Required
-2 PCs Nema 17 Stepper motor
-Arduino Uno R 3
-Expansion Board A 4988 Driver
-MG90S Metal Gear Servo
-12 v to 36 v DC Cell or battery
-Pencil
-Ball pen
-Screw
-Steps to be followed
-Step 1: Making Wooden Frame
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105833.png)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110149.png)
 
-Fig 4: Wooden Frame
-Take piece of wooden ply and make frame for X and Y axis gantry. As per above picture cut and drilled wooden ply and stick together with the help of glue gun.
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110206.png)
 
-Step 2: Making X-Axis Gantry
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105942.png)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110003.png)
 
-Fig 5: X-Axis Gantry
-Insert the stepper motor in the hole of wooden frame. As per above picture insert screw and pencil inside the hole. This screw is provide the sliding movement to pen so we can draw anything with the help of this machine.
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110025.png)
 
-Step 3: Join X-Axis and Y-Axis Gantry together
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110047.png)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110617.png)
 
-Fig 6: Join X-Axis & Y-Axis Gantry
-We need to make two same gantry X and Y. Now Stick X gantry to Y gantry as per above picture. After that your machine is ready to work in XY horizontal surface. Now we require to make z axis for pen movement. This was done by servo motor.
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110642.png)
 
-Step 4: Connect the Servo Motor to the Gantry
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110353.png)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Untitled-design-2.jpg)
 
-Fig 7: Adding servo motor
-Take glue gun and apply on X axis gantry as per picture. Stick servo motor on X axis gantry as per Picture (Shaft of servo motor should be outside).
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110539.png)
 
-Step 5: Flexible pen making
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110549.png)
 
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110558.png)
 
-Fig 8: Pen making
-To make z axis we need that pen must be flexible to up and down.
+![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110706.png)
 
-Open your pen.
-Cut top end of refill(1 cm).
-Take spring of any other pen.
-Mount this Spring on top end of refill.
-Take some length of sewing thread and bind this thread on refill.
-Make hole on pen case and close this pen.
-Step 6: Connect Pen
+![]()
 
+![]()
 
-Fig 9: Pen Connection
-Take glue gun and apply on servo motor bigger side of shaft. The flexible-nib pen is mounted on a servo motor which rotates the tip onto the writing surface. Bind Thread on servo motor shaft as per pic.
+![]()
 
-Step 7: Wiring of all components
+![]()
 
+![]()
 
-Fig 10: Circuit connections
-Place 12 Volt DC Battery on Back side of XY axis Gantry.
-Place Combination of all circuit (2 PCs Stepper Motor Driver with heat sink , Expansion Board A4988 Driver , Arduino Uno R3) On Back side of this 12 volt battery
-Connect 12 volt dc battery as positive(+) and negative(-) connector.
-Attach X and Y axes Stepper motor on Expansion Board A4988 Driver as per circuit diagram.
-Connect servo motor as per circuit diagram.
-Step 8: BEN-BOX Software Configuration
-
-
-Fig 11: Software Configuration
-Download ben box software on your computer and connect this with USB connector.
-Open Software
-Connect USB Plug
-On Update Firmware select COM (3,4 OR 5). and browse firmware from downloaded software
-Select all Value of software as per all pic
-OUTPUT
-
-
-Fig 12: Final output
-VERTICAL DRAWING BOT
-
-Fig 1: VERTICAL DRAWING BOT
-https://www.hackster.io/mertarduino/make-arduino-xy-plotter-drawing-robot-polargraph-b4fe36/
-
-With Drawing Robot you can draw images on wall, panel or A4 paper. You can print pictures or print text.
-
-Tools to be used
-Drill Machine
-Screw Driver
-computer/Laptop
-Glue Gun
-Materials
-Arduino Board
-L293D motor shield
-L293D motor driver IC
-Nema17 stepper motor
-Servo Motor
-GT2 pulley 16 teeth
-GT2 Rubber belt
-Adapter Supply
-Jumper wire
-Lead weights
-3-D model
-Machine Drawing Area
-Remember that your machine size is NOT the same as your surface siz.
-Your PAGE or drawing AREA size will be smaller.
-Machine Width: This is the distance between two closest points on the sprockets (between two pulleys).
-Machine Height: This is the distance from the sprocket axis to bottom of your drawing (board) area.
-Home Point: This is a magic point marked on the centerline, exactly 120mm (12cm) down from the top edge of your machine.
-Keep the dimensions of your machine. We will use these values in the software section.
-Define first settings-Machine dimesions
-Open Processing. Then open polargraphcontroller (file -> sketchbook -> polargraphcontroller)
-Run the program by pressing the Run button.
-Enter the Setup section from the tool bar.
-Adjust the size between two pulleys on the Machine Width
-Adjust the Machine Height (height between the pulleyand the end of the panel)
-After machine dimensions, adjust the size the area you will draw. (If ou will draw on an A4 paper, set the A4 size.)
-Then, first clicthe Center Page and then set the Page Pos Y value 120.
-Secondly click Center Home Point and set Home Pos Y value 120.
-Stepper motor and pulley settings
-Set the MM Per Rev value according to the pulley and belt you are using. For example, if the belt is GT2 the lue is 2mm. If the pulley has 16 teeth, 2x16 = 32mm. So, the belt will advance 2mm each turn.
-Adjust Steps Per Rev according to the stepper motor type. For example, if te step angle of the used stepper motor is 1.8 degrees the value is 200 steps. This value is adjust to 400 because dual motor is used.
-Servo motor settings
-Pen Up Position and Pen Down Position values are the operating angle of the servo motor.
-Click Serial Port and select Arduino's port from the list of connected devices.
-When the correct port is selected, the 'No Serial Connection' display will turn GREEN and the port number to which it is CONNECTED will be displayed.
-Click on 'Command Queue' and command transmission is activated.
-Click Upload Lift Range, then click Test Lift Range and test the servo motor angle.
-Last Settings - Upload vector image and start the print
-Save your setting. Load your setting every time you turn on the program.
-Click the Input tab and switch to the main screen of the program.
-Then we will anually set the gondola for 'Set Home' manually. Move the gondola by manually and move it to the previously defined home point. The gondola must be adjusted this way before each drawing before clicking 'Set Home'.
-After this adjustment is done, Set Home and Set Pen Position are clicked.
-Click Set Area to specify your drawing are. Then click Set Frame to Area to make all necessary settings for drawing.
-Draw Vector
-Find any vector drawing image. Convert image to the SVG format from any converter platform.
-After select Load Vector from program. Adjust image size with Resize Vector. Move the image to the desired area with Move Vector. Then adjust the area to be printed with Select Area and Set Frame to Area.
-Finally, click the Draw Vector command to start the machine.
-## All components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects):
+![]()
 ### 
 |Sl.no|Components/parts used|Mechanism/principle identified|Links|
 |--|--|--|--|
