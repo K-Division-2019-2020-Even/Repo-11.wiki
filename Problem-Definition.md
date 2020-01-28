@@ -49,7 +49,13 @@
 ## 1.5 Establish Functions
 |Sl.no|Functions|
 |--|--|
-|1.|The machine should be able to draw various shapes|
-|2.|Machine should have an indicator , to indicate the completion of task|
-
+|1.|Indicate on/off status|
+|2.|Draw various designs|
+|3.|Should have a pen holder |
+|4.|Navigate through x&y axes|
+|5.|Prommpt the users before starting the drawing process|
+|6.|Should be able hold the paper|
+|7.|Check any harsh movement in gears or in threaded shaft|
+|8.|Lift the pen during manoeuvres|
+|9.|Indicate the end of task|
 ## _Problem definition version 1.3_ :-Design a semi automatic drawing bot, which runs on batteries which is easily portable,requires less maintenance and user friendly,it should be able to draw a different number Of art forms on any kind of surface, it should weigh under 2kgs, cost should be under Rs 4000,size of the machine should be 2ft*2ft ,it should work on battery backup of around 3 hours, it should have an interface through computing device, it should complete any design within 20 minutes.The bot should indicate the completion of task>
