@@ -27,7 +27,7 @@ A CNC router can reduce waste, the frequency of errors, and the time the finishe
 
 ## DIY projects:
 
-## Crazy Engineer’s Drawing Robot Arduino GRBL CoreXY Drawbot:
+## 1.Crazy Engineer’s Drawing Robot Arduino GRBL CoreXY Drawbot:
 
 ![](https://hackster.imgix.net/uploads/attachments/308857/73_2bfTW9yEOH.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
@@ -86,7 +86,11 @@ Project Bill of Material
 
 ![](https://hackster.imgix.net/uploads/attachments/308834/71.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
-## Homework drawing machine:
+
+
+
+
+## 2.Homework drawing machine:
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110928.png)
 
