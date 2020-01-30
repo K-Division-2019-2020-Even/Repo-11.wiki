@@ -1,6 +1,6 @@
-# Conceptual Design
+# * Conceptual Design
 
-## Establish Functions
+## * Establish Functions
 |Sl.no|Functions|
 |--|--|
 |1.|Indicate on/off status|
