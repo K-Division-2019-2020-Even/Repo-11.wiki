@@ -31,7 +31,9 @@ A CNC router can reduce waste, the frequency of errors, and the time the finishe
 
 ![](https://hackster.imgix.net/uploads/attachments/308857/73_2bfTW9yEOH.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
-Project Bill of Material
+![](https://hackster.imgix.net/uploads/attachments/308834/71.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
+
+### Project Bill of Material
 • 2 x NEMA 17 Steppers 1.8 Degree Step 12v Torque more than 5kg/cm
 • 4 x 8mm smooth rods (I used 8mm, will Suggest you to use 10mm/12mm) 600mm Long
 • 8 x SC8UU (Will suggest u to use SC10UU/SC12UU)
@@ -63,28 +65,13 @@ Project Bill of Material
 • Miscellaneous Tools and Components
 
 
-
-![](https://hackster.imgix.net/uploads/attachments/308818/41.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308819/74.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308820/85.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308820/85.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308821/88.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308822/89.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
-![](https://hackster.imgix.net/uploads/attachments/308823/31.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
-
 ![](https://hackster.imgix.net/uploads/attachments/308824/36.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
 ![](https://hackster.imgix.net/uploads/attachments/308825/44.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
 ![](https://hackster.imgix.net/uploads/attachments/308837/77.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
 
-![](https://hackster.imgix.net/uploads/attachments/308834/71.jpg?auto=compress%2Cformat&w=740&h=555&fit=max)
+
 
 
 
@@ -96,17 +83,12 @@ Project Bill of Material
 
 STEP : 1 WOODEN FRAME MAKING
 
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105309.png)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105322.png)
-
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105529.png)
 
 Take piece of wooden ply and make frame for X and Y axis  gantry. As per above picture cut and drilled wooden ply and stick together with the help of glue gun.
 
 STEP : 3 MAKING X- AXIS GANTRY
 
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105559.png)
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105833.png)
 
@@ -128,10 +110,6 @@ Take glue gun and apply on X axis gantry as per picture. Stick servo motor on X 
 
 STEP : 6 FLEXIBLE NIB-PEN MAKING
 
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-105942.png)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110003.png)
-
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110025.png)
 
 To make z axis we need that pen must be flexible to up and down.
@@ -145,7 +123,6 @@ Make hole on pen case and close this pen as per last pic
 
 STEP : 7 CONNECT PEN
 
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110047.png)
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110617.png)
 
@@ -153,19 +130,12 @@ Take glue gun and apply on servo motor bigger side of shaft. The flexible-nib pe
 
 STEP : 8 TAKE ALL CIRCUIT
 
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110642.png)
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110353.png)
 
 Stepper Motor Driver connect on Expansion Board A 4988 Driver module. Then this combination connect on Arduino Uno R 3 (As per circuit Diagram).
 
 STEP : 9 WIRING
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Untitled-design-2.jpg)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110539.png)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110549.png)
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110558.png)
 
@@ -176,12 +146,6 @@ Attach X and Y axes Stepper motor on Expansion Board A4988 Driver as per circuit
 Connect servo motor as per circuit diagram
 
 STEP : 10 BEN-BOX SOFTWARE CONFIGURATION
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110706.png)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/F81BZNMJASJRRSB.LARGE_.jpg)
-
-![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/FZCBS8PJASJRRSS.LARGE_.jpg)
 
 ![](https://www.creativitybuzz.org/wp-content/uploads/2018/03/FWBT1C2JASJRRZK.LARGE_.jpg)
 
