@@ -13,13 +13,19 @@
 |8.|Lift the pen during manoeuvres|
 |9.|Indicate the end of task|
 
-
-
-
-
-
 ## FUNCTION TREE:
 ![](https://github.com/K-Division-2019-2020-Even/Repo-11/blob/master/chart.png?raw=true)
+
+
+## Morphological Chart:
+
+![](https://github.com/K-Division-2019-2020-Even/Repo-11/blob/master/MORPHO.png?raw=true)
+
+
+
+
+
+
 
 
 
