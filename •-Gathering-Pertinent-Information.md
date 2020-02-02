@@ -204,10 +204,13 @@ Digital Printers are sometimes erroneously referred to as being “Digital Print
 |--|--|--|
 |1.|PCs Ne-ma stepper motors|2*955|
 |2.|Arduino Uno R3|420|
-|3.|Expansion board A4988 Driver|206|
-|4.|Mg 90s Metal Gear Servo|349|
-|5.|36V Battery|499|
-|6.|Adhesive, Nut and Bolt, Holder ,Zip Tie, Plane ,Shaft pencil+ Marker + Pen +…|600|
+|3.|L293D Motor Shield |390|
+|4.|L293D Motor IC|310|
+|5.|MG90s Metal Gear Servo|400|
+|6.|GT2 Pulley 16 Teeth Set |370|
+|7.|GT2 Rubber Belt (5M)|460|
+|8.|Adapter Power Supply |750|
+|9.|PVC-pipes,adhesive, Nut and Bolt, Holder ,Zip Tie, Plane |600|
 |Total|--|Rs 4000|
 
 ## References:
