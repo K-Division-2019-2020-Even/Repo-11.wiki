@@ -1,4 +1,4 @@
-# • Gathering Pertinent Information
+# 3.Gathering Pertinent Information
 
 ## Need Statement:
 ### There is a need for a machine that can draw different art forms on different substrates of various shapes
